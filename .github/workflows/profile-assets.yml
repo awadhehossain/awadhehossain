@@ -1,0 +1,107 @@
+# Generates the images used by the profile README and publishes them to the
+# `output` branch. Keeping generated files off `main` means the bot never
+# commits to `main`, and a failed run never breaks the README: any card that
+# fails to generate keeps its previous version.
+
+name: Profile assets
+
+on:
+  schedule:
+    - cron: "23 0,12 * * *" # twice a day
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-assets.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-assets
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Generate snake and stats cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Load the current assets
+        run: |
+          if git clone --quiet --depth 1 --branch output "https://github.com/${GITHUB_REPOSITORY}.git" dist; then
+            rm -rf dist/.git
+          else
+            mkdir -p dist
+          fi
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=#8250df
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#d2a8ff
+
+      - name: Stats card (dark)
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&border_color=30363d&ring_color=39d353
+          path: dist/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Stats card (light)
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=1f2328&border_color=d0d7de&ring_color=1a7f37
+          path: dist/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Top languages card (dark)
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&border_color=30363d
+          path: dist/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Top languages card (light)
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=ffffff&title_color=1a7f37&text_color=1f2328&border_color=d0d7de
+          path: dist/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Check the generated files
+        run: |
+          ls -la dist
+          for f in github-snake.svg github-snake-dark.svg; do
+            test -s "dist/$f" || { echo "::error::dist/$f is missing"; exit 1; }
+          done
+          for f in stats-dark.svg stats-light.svg top-langs-dark.svg top-langs-light.svg; do
+            test -s "dist/$f" || echo "::warning::dist/$f was not generated this run"
+          done
+
+      - name: Publish to the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init --quiet --initial-branch=output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          git commit --quiet --message "Update generated profile assets"
+          git push --quiet --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
