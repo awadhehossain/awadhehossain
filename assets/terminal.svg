@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="t d">
+<title id="t">Md. Awadhe Hossain — terminal</title>
+<desc id="d">A terminal window. whoami prints Md. Awadhe Hossain. role: Developer, AI and Machine Learning, Full-Stack Web, Robotics and Embedded. Projects: Mizan, Salah Tracker, Portfolio, CV on Raspberry Pi, BondhuNet, Travelo. Status: building BondhuNet, researching power-aware GPU architecture for AI inference.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#010409"/></linearGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.025"/></pattern>
+<filter id="glow" x="-5%" y="-20%" width="110%" height="140%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="win"><rect x="1" y="1" width="898" height="358" rx="12"/></clipPath>
+<clipPath id="c1"><rect x="179.0" y="77" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;600" calcMode="discrete" begin="1.42s" dur="0.39s" fill="freeze"/></rect></clipPath><clipPath id="c3"><rect x="179.0" y="129" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;600" calcMode="discrete" begin="3.13s" dur="0.78s" fill="freeze"/></rect></clipPath><clipPath id="c5"><rect x="179.0" y="181" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;600" calcMode="discrete" begin="5.23s" dur="0.84s" fill="freeze"/></rect></clipPath><clipPath id="c7"><rect x="179.0" y="233" height="26" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;600" calcMode="discrete" begin="7.40s" dur="0.91s" fill="freeze"/></rect></clipPath>
+</defs>
+<g clip-path="url(#win)">
+<rect width="900" height="360" fill="url(#bg)"/>
+<rect width="900" height="36" fill="#161b22"/>
+<line x1="0" y1="36" x2="900" y2="36" stroke="#30363d"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
+<text x="450.0" y="23" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="13" fill="#8b949e">awadhe@github: ~</text>
+<g font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" filter="url(#glow)">
+<text x="26" y="70" opacity="0" xml:space="preserve"><tspan fill="#39d353" font-weight="700">[ OK ] </tspan><tspan fill="#8b949e">secure session established</tspan><tspan fill="#8b949e"> · </tspan><tspan fill="#58a6ff">github.com/awadhehossain</tspan><set attributeName="opacity" to="1" begin="0.50s" fill="freeze"/></text>
+<text x="26" y="96" opacity="0" xml:space="preserve"><tspan fill="#39d353" font-weight="700">awadhe@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#e6edf3">$ </tspan><set attributeName="opacity" to="1" begin="1.07s" fill="freeze"/></text>
+<rect y="83" width="9.0" height="18" fill="#39d353" opacity="0"><set attributeName="opacity" to="0.85" begin="1.42s" dur="0.54s"/><animate attributeName="x" values="179.0;188.0;197.0;206.0;215.0;224.0;233.0" calcMode="discrete" begin="1.42s" dur="0.54s" fill="freeze"/></rect>
+<text x="179.0" y="96" fill="#e6edf3" clip-path="url(#c1)" xml:space="preserve">whoami</text>
+<text x="26" y="122" opacity="0" xml:space="preserve"><tspan fill="#7ee787" font-weight="700">Md. Awadhe Hossain</tspan><set attributeName="opacity" to="1" begin="2.21s" fill="freeze"/></text>
+<text x="26" y="148" opacity="0" xml:space="preserve"><tspan fill="#39d353" font-weight="700">awadhe@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#e6edf3">$ </tspan><set attributeName="opacity" to="1" begin="2.78s" fill="freeze"/></text>
+<rect y="135" width="9.0" height="18" fill="#39d353" opacity="0"><set attributeName="opacity" to="0.85" begin="3.13s" dur="0.93s"/><animate attributeName="x" values="179.0;188.0;197.0;206.0;215.0;224.0;233.0;242.0;251.0;260.0;269.0;278.0;287.0" calcMode="discrete" begin="3.13s" dur="0.93s" fill="freeze"/></rect>
+<text x="179.0" y="148" fill="#e6edf3" clip-path="url(#c3)" xml:space="preserve">cat role.txt</text>
+<text x="26" y="174" opacity="0" xml:space="preserve"><tspan fill="#e6edf3">Developer · AI &amp; Machine Learning · Full-Stack Web · Robotics &amp; Embedded Systems</tspan><set attributeName="opacity" to="1" begin="4.31s" fill="freeze"/></text>
+<text x="26" y="200" opacity="0" xml:space="preserve"><tspan fill="#39d353" font-weight="700">awadhe@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#e6edf3">$ </tspan><set attributeName="opacity" to="1" begin="4.88s" fill="freeze"/></text>
+<rect y="187" width="9.0" height="18" fill="#39d353" opacity="0"><set attributeName="opacity" to="0.85" begin="5.23s" dur="0.99s"/><animate attributeName="x" values="179.0;188.0;197.0;206.0;215.0;224.0;233.0;242.0;251.0;260.0;269.0;278.0;287.0;296.0" calcMode="discrete" begin="5.23s" dur="0.99s" fill="freeze"/></rect>
+<text x="179.0" y="200" fill="#e6edf3" clip-path="url(#c5)" xml:space="preserve">ls ~/projects</text>
+<text x="26" y="226" opacity="0" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">Mizan/  Salah-Tracker/  Portfolio/  CV-RaspberryPi/  BondhuNet/  Travelo/</tspan><set attributeName="opacity" to="1" begin="6.48s" fill="freeze"/></text>
+<text x="26" y="252" opacity="0" xml:space="preserve"><tspan fill="#39d353" font-weight="700">awadhe@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#e6edf3">$ </tspan><set attributeName="opacity" to="1" begin="7.05s" fill="freeze"/></text>
+<rect y="239" width="9.0" height="18" fill="#39d353" opacity="0"><set attributeName="opacity" to="0.85" begin="7.40s" dur="1.06s"/><animate attributeName="x" values="179.0;188.0;197.0;206.0;215.0;224.0;233.0;242.0;251.0;260.0;269.0;278.0;287.0;296.0;305.0" calcMode="discrete" begin="7.40s" dur="1.06s" fill="freeze"/></rect>
+<text x="179.0" y="252" fill="#e6edf3" clip-path="url(#c7)" xml:space="preserve">./status --now</text>
+<text x="26" y="278" opacity="0" xml:space="preserve"><tspan fill="#e3b341" font-weight="700">[ BUILDING    ] </tspan><tspan fill="#e6edf3">BondhuNet — offline-first campus mesh messenger</tspan><set attributeName="opacity" to="1" begin="8.71s" fill="freeze"/></text>
+<text x="26" y="304" opacity="0" xml:space="preserve"><tspan fill="#d2a8ff" font-weight="700">[ RESEARCHING ] </tspan><tspan fill="#e6edf3">Power-aware GPU architecture for AI inference</tspan><set attributeName="opacity" to="1" begin="9.07s" fill="freeze"/></text>
+<text x="26" y="330" opacity="0" xml:space="preserve"><tspan fill="#39d353" font-weight="700">awadhe@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#58a6ff" font-weight="700">~</tspan><tspan fill="#e6edf3">$ </tspan><set attributeName="opacity" to="1" begin="9.64s" fill="freeze"/></text>
+<rect x="179.0" y="317" width="9.0" height="18" fill="#39d353" opacity="0"><animate attributeName="opacity" values="0.9;0.9;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" begin="9.64s" repeatCount="indefinite"/></rect>
+</g>
+<rect y="37" width="900" height="324" fill="url(#scan)"/>
+</g>
+<rect x="0.5" y="0.5" width="899" height="359" rx="12" fill="none" stroke="#30363d"/>
+</svg>
