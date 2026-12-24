@@ -2,6 +2,8 @@
 # `output` branch. Keeping generated files off `main` means the bot never
 # commits to `main`, and a failed run never breaks the README: any card that
 # fails to generate keeps its previous version.
+#
+# Neon theme: cyan #00f5ff · purple #7b2ff7 · magenta #ff00e5
 
 name: Profile assets
 
@@ -23,7 +25,7 @@ concurrency:
 
 jobs:
   generate:
-    name: Generate snake and stats cards
+    name: Generate snake, 3D contributions and stats cards
     runs-on: ubuntu-latest
     timeout-minutes: 15
 
@@ -36,20 +38,31 @@ jobs:
             mkdir -p dist
           fi
 
-      - name: Contribution snake
+      - name: Contribution snake (neon)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?palette=github-light&color_snake=#8250df
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#d2a8ff
+            dist/github-snake.svg?palette=github-light&color_snake=#7b2ff7&color_dots=#ebedf0,#d6c6ff,#a77bff,#7b2ff7,#ff00e5
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00f5ff&color_dots=#161b22,#3b1d6e,#7b2ff7,#c13cff,#ff00e5
+
+      - name: 3D contribution calendar
+        continue-on-error: true
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Copy the 3D calendar
+        continue-on-error: true
+        run: cp profile-3d-contrib/profile-night-rainbow.svg dist/profile-3d-night-rainbow.svg
 
       - name: Stats card (dark)
         continue-on-error: true
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&border_color=30363d&ring_color=39d353
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0d1117&title_color=ff00e5&icon_color=00f5ff&text_color=e6edf3&border_color=7b2ff7&ring_color=00f5ff
           path: dist/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -59,7 +72,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=1f2328&border_color=d0d7de&ring_color=1a7f37
+          options: username=${{ github.repository_owner }}&show_icons=true&bg_color=ffffff&title_color=7b2ff7&icon_color=c026d3&text_color=1f2328&border_color=d0d7de&ring_color=7b2ff7
           path: dist/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -69,7 +82,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&border_color=30363d
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=0d1117&title_color=ff00e5&text_color=e6edf3&border_color=7b2ff7
           path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -79,7 +92,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=ffffff&title_color=1a7f37&text_color=1f2328&border_color=d0d7de
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&bg_color=ffffff&title_color=7b2ff7&text_color=1f2328&border_color=d0d7de
           path: dist/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -90,7 +103,7 @@ jobs:
           for f in github-snake.svg github-snake-dark.svg; do
             test -s "dist/$f" || { echo "::error::dist/$f is missing"; exit 1; }
           done
-          for f in stats-dark.svg stats-light.svg top-langs-dark.svg top-langs-light.svg; do
+          for f in profile-3d-night-rainbow.svg stats-dark.svg stats-light.svg top-langs-dark.svg top-langs-light.svg; do
             test -s "dist/$f" || echo "::warning::dist/$f was not generated this run"
           done
 
