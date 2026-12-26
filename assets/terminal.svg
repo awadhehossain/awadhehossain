@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
 <title id="t">Md. Awadhe Hossain — terminal</title>
-<desc id="d">A terminal window. whoami prints Md. Awadhe Hossain. role: Developer, AI and Machine Learning, Full-Stack Web, Robotics and Embedded. Projects: Mizan, Salah Tracker, Portfolio, CV on Raspberry Pi, BondhuNet, Travelo. Status: building BondhuNet, researching power-aware GPU architecture for AI inference.</desc>
+<desc id="d">A terminal window. whoami prints Md. Awadhe Hossain. role: Developer, AI and Machine Learning, Full-Stack Web, Robotics and Embedded. Projects: Zakat Calculator, Mizan, Salah Tracker, Portfolio, CV on Raspberry Pi, BondhuNet, Travelo. Status: building BondhuNet, researching power-aware GPU architecture for AI inference.</desc>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#010409"/></linearGradient>
 <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#ffffff" opacity="0.025"/></pattern>
@@ -27,7 +27,7 @@
 <text x="26" y="200" opacity="0" xml:space="preserve"><tspan fill="#00f5ff" font-weight="700">awadhe@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#ff00e5" font-weight="700">~</tspan><tspan fill="#e6edf3">$ </tspan><set attributeName="opacity" to="1" begin="4.88s" fill="freeze"/></text>
 <rect y="187" width="9.0" height="18" fill="#00f5ff" opacity="0"><set attributeName="opacity" to="0.85" begin="5.23s" dur="0.99s"/><animate attributeName="x" values="179.0;188.0;197.0;206.0;215.0;224.0;233.0;242.0;251.0;260.0;269.0;278.0;287.0;296.0" calcMode="discrete" begin="5.23s" dur="0.99s" fill="freeze"/></rect>
 <text x="179.0" y="200" fill="#e6edf3" clip-path="url(#c5)" xml:space="preserve">ls ~/projects</text>
-<text x="26" y="226" opacity="0" xml:space="preserve"><tspan fill="#ff00e5" font-weight="700">Mizan/  Salah-Tracker/  Portfolio/  CV-RaspberryPi/  BondhuNet/  Travelo/</tspan><set attributeName="opacity" to="1" begin="6.48s" fill="freeze"/></text>
+<text x="26" y="226" opacity="0" xml:space="preserve"><tspan fill="#ff00e5" font-weight="700">Zakat-Calculator/  Mizan/  Salah-Tracker/  Portfolio/  CV-RaspberryPi/  BondhuNet/  Travelo/</tspan><set attributeName="opacity" to="1" begin="6.48s" fill="freeze"/></text>
 <text x="26" y="252" opacity="0" xml:space="preserve"><tspan fill="#00f5ff" font-weight="700">awadhe@github</tspan><tspan fill="#e6edf3">:</tspan><tspan fill="#ff00e5" font-weight="700">~</tspan><tspan fill="#e6edf3">$ </tspan><set attributeName="opacity" to="1" begin="7.05s" fill="freeze"/></text>
 <rect y="239" width="9.0" height="18" fill="#00f5ff" opacity="0"><set attributeName="opacity" to="0.85" begin="7.40s" dur="1.06s"/><animate attributeName="x" values="179.0;188.0;197.0;206.0;215.0;224.0;233.0;242.0;251.0;260.0;269.0;278.0;287.0;296.0;305.0" calcMode="discrete" begin="7.40s" dur="1.06s" fill="freeze"/></rect>
 <text x="179.0" y="252" fill="#e6edf3" clip-path="url(#c7)" xml:space="preserve">./status --now</text>
