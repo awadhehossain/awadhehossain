@@ -9,7 +9,7 @@
 
 <br /><br />
 
-<img alt="Terminal window introducing Md. Awadhe Hossain: Developer, AI and Machine Learning, Full-Stack Web, Robotics and Embedded Systems. Projects: Pani, Zakat Calculator, Mizan, Salah Tracker, Portfolio, computer vision on Raspberry Pi, BondhuNet, Travelo. Currently building BondhuNet and researching power-aware GPU architecture for AI." src="./assets/terminal.svg" width="100%" />
+<img alt="Terminal window introducing Md. Awadhe Hossain: Developer, AI and Machine Learning, Full-Stack Web, Robotics and Embedded Systems. Projects: Pani, Zakat Calculator, FundBridge, DanaScope, Mizan, Salah Tracker, BondhuNet. Currently building BondhuNet and researching power-aware GPU architecture for AI." src="./assets/terminal.svg" width="100%" />
 
 </div>
 
@@ -52,9 +52,10 @@ int main(void) {
         <li>Daily, weekly, monthly and yearly goals from age and weight or your own numbers, with progress rings, streaks and a calendar</li>
         <li>Character, carved table and glass modelled in code with Three.js: a jointed arm, and water that stays level as the glass tips</li>
         <li>PDF and CSV reports, reminders with a Ramadan mode, offline use, and optional Google sign-in with per-user Firestore rules</li>
+        <li>Android app (Capacitor) with reminders that fire while the app is closed and log a glass straight from the notification</li>
       </ul>
       <p><img alt="React" src="https://img.shields.io/badge/React-0D1117?style=flat-square&amp;logo=react&amp;logoColor=FF00E5" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&amp;logo=typescript&amp;logoColor=FF00E5" /> <img alt="Vite" src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&amp;logo=vite&amp;logoColor=FF00E5" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0D1117?style=flat-square&amp;logo=threedotjs&amp;logoColor=FF00E5" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&amp;logo=firebase&amp;logoColor=FF00E5" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&amp;logo=vercel&amp;logoColor=FF00E5" /> <img alt="Vitest" src="https://img.shields.io/badge/Vitest-0D1117?style=flat-square&amp;logo=vitest&amp;logoColor=FF00E5" /></p>
-      <p><a href="https://pani-water-tracker.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Drinking_Water_Tracker"><b>&lt;/&gt; Code</b></a></p>
+      <p><a href="https://pani-water-tracker.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Drinking_Water_Tracker"><b>&lt;/&gt; Code</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Pani_Andriod"><b>📱 Android app</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🌙 Zakat Calculator</h3>
@@ -87,9 +88,10 @@ int main(void) {
         <li>One-tap tracking with Google sign-in; month and year views, a 12-month heatmap, streaks and per-prayer insights</li>
         <li>Offline-first with optimistic updates and live sync across devices; a guest mode that moves its data into the account on sign-in; installable as a web app</li>
         <li>Prayer times calculated on the device (adhan, 12 methods), so the user’s location is never uploaded; compact storage with one Firestore document per year and a 5-bit mask per day</li>
+        <li>Weekly, monthly and yearly reports with PDF download, plus an Android app (Capacitor) with prayer-time notifications and a “Mark as prayed” button</li>
       </ul>
       <p><img alt="React" src="https://img.shields.io/badge/React-0D1117?style=flat-square&amp;logo=react&amp;logoColor=FF00E5" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&amp;logo=typescript&amp;logoColor=FF00E5" /> <img alt="Vite" src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&amp;logo=vite&amp;logoColor=FF00E5" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0D1117?style=flat-square&amp;logo=threedotjs&amp;logoColor=FF00E5" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&amp;logo=firebase&amp;logoColor=FF00E5" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&amp;logo=vercel&amp;logoColor=FF00E5" /></p>
-      <p><a href="https://salah-tracker-wu53.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Salah-Tracker"><b>&lt;/&gt; Code</b></a></p>
+      <p><a href="https://salah-tracker-wu53.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Salah-Tracker"><b>&lt;/&gt; Code</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Salah-Tracker-Android"><b>📱 Android app</b></a></p>
     </td>
   </tr>
   <tr>
@@ -144,10 +146,12 @@ int main(void) {
 
 ## 🛠️ In progress
 
-- **BondhuNet** · <sub>team project, team “ERROR 404”</sub><br />
-  An offline-first campus mesh messenger built with Spring Boot: UDP peer discovery, TCP gossip sync and multithreaded networking.
+- **[BondhuNet](https://github.com/awadhehossain/Bondhu_Net)** · <sub>team project, team “ERROR 404” · 60% milestone</sub><br />
+  An offline-first campus messenger for internet shutdowns, built with Spring Boot and MySQL: UDP peer discovery on its own threads, laptop-to-laptop TCP gossip sync with a live feed, Student, Class representative, Teacher and Admin roles, and two-step sign-in with a campus code that needs no internet.
 - **Power-Aware GPU Architecture for AI** · <sub>research</sub><br />
-  Measuring the energy, performance and accuracy trade-offs of AI inference across precisions and power limits on an NVIDIA RTX 5060 Ti 16GB, working toward a research paper.
+  Measuring the energy, performance and accuracy trade-offs of AI inference across precisions and power limits on an NVIDIA RTX 5060 Ti 16GB. Research paper in progress with my supervisor, Prof. Dr. Md. Motaharul Islam (UIU).
+- **BD-AgriData** · <sub>dataset</sub><br />
+  A dataset of Bangladesh’s crops with one complete entry per crop: Bangla and scientific names, varieties, growing season, suitable soil, diseases with pictures, pests and pesticides.
 
 ## 🗂️ More projects
 
@@ -176,7 +180,6 @@ Also built: a body-following drone, an Autonomous Disaster Rescue Vehicle (ADRV)
 | Project | Highlights |
 | --- | --- |
 | Travelo | A tour-guide project built for my Database Management Systems (DBMS) course |
-| Mutual Fund Types | A software project on the different types of mutual funds |
 
 </details>
 
@@ -185,27 +188,31 @@ Also built: a body-following drone, an Autonomous Disaster Rescue Vehicle (ADRV)
 <table align="center">
   <tr>
     <td align="center"><b>Languages</b></td>
-    <td><img alt="c,cpp,java,py,js,ts,html,css" src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts,html,css&amp;theme=dark" /></td>
+    <td><img alt="C, C++, Java, Python, JavaScript, TypeScript, HTML5, CSS3" src="./assets/stack/languages.svg" /></td>
   </tr>
   <tr>
     <td align="center"><b>Frontend</b></td>
-    <td><img alt="react,vite,tailwind,threejs" src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs&amp;theme=dark" /><br /><img alt="Framer Motion" src="https://img.shields.io/badge/Framer%20Motion-0D1117?style=flat-square&amp;logo=framer&amp;logoColor=00F5FF" /></td>
+    <td><img alt="React, Vite, Tailwind CSS, Three.js, Framer Motion" src="./assets/stack/frontend.svg" /></td>
   </tr>
   <tr>
     <td align="center"><b>Backend &amp; cloud</b></td>
-    <td><img alt="spring,nodejs,express,fastapi,mysql,firebase,vercel" src="https://skillicons.dev/icons?i=spring,nodejs,express,fastapi,mysql,firebase,vercel&amp;theme=dark" /></td>
+    <td><img alt="Spring Boot, Node.js, Express, FastAPI, MySQL, Firebase, Vercel" src="./assets/stack/backend.svg" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Mobile</b></td>
+    <td><img alt="Android, Capacitor" src="./assets/stack/mobile.svg" /></td>
   </tr>
   <tr>
     <td align="center"><b>AI, ML &amp; data</b></td>
-    <td><img alt="tensorflow,sklearn,opencv" src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&amp;theme=dark" /><br /><img alt="Keras" src="https://img.shields.io/badge/Keras-0D1117?style=flat-square&amp;logo=keras&amp;logoColor=FF00E5" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&amp;logo=numpy&amp;logoColor=FF00E5" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&amp;logo=pandas&amp;logoColor=FF00E5" /> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square" /> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-0D1117?style=flat-square&amp;logo=jupyter&amp;logoColor=FF00E5" /></td>
+    <td><img alt="TensorFlow, Keras, scikit-learn, OpenCV, NumPy, Pandas, Matplotlib, Jupyter" src="./assets/stack/ai-ml.svg" /></td>
   </tr>
   <tr>
     <td align="center"><b>Hardware</b></td>
-    <td><img alt="arduino,raspberrypi" src="https://skillicons.dev/icons?i=arduino,raspberrypi&amp;theme=dark" /><br /><img alt="ESP32" src="https://img.shields.io/badge/ESP32-0D1117?style=flat-square&amp;logo=espressif&amp;logoColor=00F5FF" /></td>
+    <td><img alt="Arduino, ESP32, Raspberry Pi" src="./assets/stack/hardware.svg" /></td>
   </tr>
   <tr>
     <td align="center"><b>Tools &amp; design</b></td>
-    <td><img alt="git,github,vscode,figma" src="https://skillicons.dev/icons?i=git,github,vscode,figma&amp;theme=dark" /><br /><img alt="Canva" src="https://img.shields.io/badge/Canva-0D1117?style=flat-square" /> <img alt="Adobe" src="https://img.shields.io/badge/Adobe-0D1117?style=flat-square" /></td>
+    <td><img alt="Git, GitHub, VS Code, Figma, Canva, Photoshop" src="./assets/stack/tools.svg" /></td>
   </tr>
 </table>
 
