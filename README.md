@@ -9,7 +9,7 @@
 
 <br /><br />
 
-<img alt="Terminal window introducing Md. Awadhe Hossain: Developer, AI and Machine Learning, Full-Stack Web, Robotics and Embedded Systems. Projects: Zakat Calculator, Mizan, Salah Tracker, Portfolio, computer vision on Raspberry Pi, BondhuNet, Travelo. Currently building BondhuNet and researching power-aware GPU architecture for AI." src="./assets/terminal.svg" width="100%" />
+<img alt="Terminal window introducing Md. Awadhe Hossain: Developer, AI and Machine Learning, Full-Stack Web, Robotics and Embedded Systems. Projects: Pani, Zakat Calculator, Mizan, Salah Tracker, Portfolio, computer vision on Raspberry Pi, BondhuNet, Travelo. Currently building BondhuNet and researching power-aware GPU architecture for AI." src="./assets/terminal.svg" width="100%" />
 
 </div>
 
@@ -46,6 +46,17 @@ int main(void) {
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3>💧 Pani — Daily Water Tracker</h3>
+      <p><em>Pour a glass and a 3D character drinks it with you, in Bangla and English.</em></p>
+      <ul>
+        <li>Daily, weekly, monthly and yearly goals from age and weight or your own numbers, with progress rings, streaks and a calendar</li>
+        <li>Character, carved table and glass modelled in code with Three.js: a jointed arm, and water that stays level as the glass tips</li>
+        <li>PDF and CSV reports, reminders with a Ramadan mode, offline use, and optional Google sign-in with per-user Firestore rules</li>
+      </ul>
+      <p><img alt="React" src="https://img.shields.io/badge/React-0D1117?style=flat-square&amp;logo=react&amp;logoColor=FF00E5" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&amp;logo=typescript&amp;logoColor=FF00E5" /> <img alt="Vite" src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&amp;logo=vite&amp;logoColor=FF00E5" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0D1117?style=flat-square&amp;logo=threedotjs&amp;logoColor=FF00E5" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&amp;logo=firebase&amp;logoColor=FF00E5" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&amp;logo=vercel&amp;logoColor=FF00E5" /> <img alt="Vitest" src="https://img.shields.io/badge/Vitest-0D1117?style=flat-square&amp;logo=vitest&amp;logoColor=FF00E5" /></p>
+      <p><a href="https://pani-water-tracker.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Drinking_Water_Tracker"><b>&lt;/&gt; Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>🌙 Zakat Calculator</h3>
       <p><em>A bilingual 3D zakat calculator for Bangladesh: pick what you own and see what you owe.</em></p>
       <ul>
@@ -56,6 +67,8 @@ int main(void) {
       <p><img alt="React" src="https://img.shields.io/badge/React-0D1117?style=flat-square&amp;logo=react&amp;logoColor=00F5FF" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&amp;logo=typescript&amp;logoColor=00F5FF" /> <img alt="Vite" src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&amp;logo=vite&amp;logoColor=00F5FF" /> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=flat-square&amp;logo=tailwindcss&amp;logoColor=00F5FF" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0D1117?style=flat-square&amp;logo=threedotjs&amp;logoColor=00F5FF" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&amp;logo=firebase&amp;logoColor=00F5FF" /> <img alt="Vitest" src="https://img.shields.io/badge/Vitest-0D1117?style=flat-square&amp;logo=vitest&amp;logoColor=00F5FF" /></p>
       <p><a href="https://zakat-calculator-olive.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Zakat_Calculator"><b>&lt;/&gt; Code</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🟢 Mizan — Good &amp; Bad Deeds Tracker</h3>
       <p><em>Weigh your days against daily, weekly, monthly and yearly goals.</em></p>
@@ -67,8 +80,6 @@ int main(void) {
       <p><img alt="React" src="https://img.shields.io/badge/React-0D1117?style=flat-square&amp;logo=react&amp;logoColor=00F5FF" /> <img alt="Vite" src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&amp;logo=vite&amp;logoColor=00F5FF" /> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=flat-square&amp;logo=tailwindcss&amp;logoColor=00F5FF" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0D1117?style=flat-square&amp;logo=threedotjs&amp;logoColor=00F5FF" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&amp;logo=firebase&amp;logoColor=00F5FF" /> <img alt="Vitest" src="https://img.shields.io/badge/Vitest-0D1117?style=flat-square&amp;logo=vitest&amp;logoColor=00F5FF" /></p>
       <p><a href="https://mizan-ochre-nu.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Mizan"><b>&lt;/&gt; Code</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🕌 Salah Tracker</h3>
       <p><em>Track the five daily prayers on any device, offline or online.</em></p>
@@ -80,6 +91,8 @@ int main(void) {
       <p><img alt="React" src="https://img.shields.io/badge/React-0D1117?style=flat-square&amp;logo=react&amp;logoColor=FF00E5" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&amp;logo=typescript&amp;logoColor=FF00E5" /> <img alt="Vite" src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&amp;logo=vite&amp;logoColor=FF00E5" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0D1117?style=flat-square&amp;logo=threedotjs&amp;logoColor=FF00E5" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&amp;logo=firebase&amp;logoColor=FF00E5" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&amp;logo=vercel&amp;logoColor=FF00E5" /></p>
       <p><a href="https://salah-tracker-wu53.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/Salah-Tracker"><b>&lt;/&gt; Code</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>💹 FundBridge</h3>
       <p><em>A mutual fund marketplace and investment crowdfunding platform for the Bangladesh market.</em> <sub>· Software Engineering Lab</sub></p>
@@ -91,8 +104,6 @@ int main(void) {
       <p><img alt="React" src="https://img.shields.io/badge/React-0D1117?style=flat-square&amp;logo=react&amp;logoColor=7B2FF7" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&amp;logo=nodedotjs&amp;logoColor=7B2FF7" /> <img alt="Express" src="https://img.shields.io/badge/Express-0D1117?style=flat-square&amp;logo=express&amp;logoColor=7B2FF7" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&amp;logo=mysql&amp;logoColor=7B2FF7" /> <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&amp;logo=fastapi&amp;logoColor=7B2FF7" /> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-0D1117?style=flat-square&amp;logo=tailwindcss&amp;logoColor=7B2FF7" /></p>
       <p><a href="https://github.com/awadhehossain/Mutual_Fund"><b>&lt;/&gt; Code</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>🦟 DanaScope — Dengue Mosquitoes by Their Wingbeats</h3>
       <p><em>Classifies mosquito species from short wingbeat recordings and flags Aedes, the dengue carrier.</em> <sub>· AI Lab, team DanaScope</sub></p>
@@ -104,6 +115,8 @@ int main(void) {
       <p><img alt="Python" src="https://img.shields.io/badge/Python-0D1117?style=flat-square&amp;logo=python&amp;logoColor=00F5FF" /> <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-0D1117?style=flat-square&amp;logo=scikitlearn&amp;logoColor=00F5FF" /> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&amp;logo=numpy&amp;logoColor=00F5FF" /> <img alt="Pandas" src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&amp;logo=pandas&amp;logoColor=00F5FF" /> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-0D1117?style=flat-square&amp;logo=jupyter&amp;logoColor=00F5FF" /></p>
       <p><a href="https://github.com/awadhehossain/DanaScope"><b>&lt;/&gt; Code</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🌌 Developer Portfolio</h3>
       <p><em>An interactive 3D portfolio with a particle-galaxy hero.</em></p>
@@ -115,9 +128,7 @@ int main(void) {
       <p><img alt="HTML5" src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&amp;logo=html5&amp;logoColor=FF00E5" /> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&amp;logo=css&amp;logoColor=FF00E5" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&amp;logo=javascript&amp;logoColor=FF00E5" /> <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0D1117?style=flat-square&amp;logo=threedotjs&amp;logoColor=FF00E5" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-0D1117?style=flat-square&amp;logo=vercel&amp;logoColor=FF00E5" /></p>
       <p><a href="https://portfoliyo-three-omega.vercel.app"><b>▶ Live demo</b></a> &nbsp;·&nbsp; <a href="https://github.com/awadhehossain/portfoliyo"><b>&lt;/&gt; Code</b></a></p>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>👁️ Computer Vision on Raspberry Pi</h3>
       <p><em>Real-time camera intelligence running on a Raspberry Pi.</em></p>
       <ul>
